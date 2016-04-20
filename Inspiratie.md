@@ -1,6 +1,7 @@
-Farm management
-http://farmos.org/
+**Farm management**
 
+* http://farmos.org/
 
-Sensors
-http://openpipekit.github.io/
+**Sensors**
+
+* http://openpipekit.github.io/
